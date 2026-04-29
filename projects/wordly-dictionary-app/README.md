@@ -1,29 +1,38 @@
 # Wordly Dictionary App
 
-A simple web dictionary that looks up English words, displays definitions, pronunciation, and audio, and updates results without reloading the page.
+A friendly dictionary web app that lets you look up English words instantly. Type a word, and the app fetches definitions, pronunciation, audio, examples, and synonyms without reloading the page.
 
-## What it does
+## Features implemented
 
-- Fetches meanings from the Free Dictionary API
-- Shows pronunciation text and audio playback when available
-- Displays multiple meanings, examples, and synonyms
-- Handles empty input and unknown words with helpful messages
-- Stores favorite words in `localStorage`
+- Search for English words using the Free Dictionary API
+- Display definitions, part of speech, and example usage
+- Show pronunciation text and audio playback when available
+- Highlight synonyms when they are provided
+- Handle empty searches and missing words with helpful messages
+- Save favorite words locally using `localStorage`
 
-## Quick start
+## How to run the project
 
 1. Open the project folder.
-2. Open `index.html` in a browser.
-3. Enter a word and search.
+2. Open `index.html` in a web browser.
+3. Type a word into the search field.
+4. Press **Search** or hit **Enter**.
+5. View the results immediately on the same page.
 
-## Files
+## Technologies used
 
-- `index.html` — app layout and form
-- `style.css` — page styling
-- `script.js` — API fetch, rendering, and favorites logic
+- HTML
+- CSS
+- JavaScript
+- [Free Dictionary API](https://dictionaryapi.dev/)
 
-## Notes
+## Project files
 
-- Requires internet access for live dictionary lookup.
-- Favorite words persist locally in the browser.
-- This is a static app and does not need a server to run.
+- `index.html` — page structure and search form
+- `style.css` — usability-focused styling and responsive layout
+- `script.js` — lookup logic, rendering, and favorites handling
+- `README.md` — this project overview
+
+## License
+
+This project is provided under the MIT License.
